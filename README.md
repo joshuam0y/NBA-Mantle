@@ -2,6 +2,8 @@
 
 NBA similarity guessing game: guess players, read a 0–100 score, and find the hidden player.
 
+Play it: [https://joshuam0y.github.io/NBA-Mantle/](https://joshuam0y.github.io/NBA-Mantle/)
+
 Live API: [https://nba-mantle-6-5.onrender.com/api/health](https://nba-mantle-6-5.onrender.com/api/health)
 
 ## What it does
@@ -29,7 +31,7 @@ Similarity points come from shared seasons on the same team, shared teammates, s
 
 `nba_mantle_backend.py` loads `players_awards.json` at startup, builds the Daily and Hardcore pools, and scores guesses in process. The daily target is a SHA-256 of the UTC date, used as an index into the daily pool. Hardcore draws at random. CORS is open on the API.
 
-The Flask app serves a production React `build/` directory at `/` when that folder sits next to the app, and serves JSON under `/api`. On the Render host, `/api/health` responds and `/` returns 404, because no `build/` directory is deployed there. This repo does not configure a separate frontend host. The routes are:
+The Flask app serves a production React `build/` directory at `/` when that folder sits next to the app, and serves JSON under `/api`. On the Render host, `/api/health` responds and `/` returns 404, because no `build/` directory is deployed there. The frontend is hosted on GitHub Pages: `.github/workflows/pages.yml` builds `nba-frontend/` and publishes it on every push to `main` that changes the frontend. The routes are:
 
 - `GET /api/health`
 - `GET /api/players`
