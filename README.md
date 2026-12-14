@@ -2,7 +2,7 @@
 
 NBA similarity guessing game: guess players, read a 0–100 score, and find the hidden player.
 
-Play it: [https://joshuam0y.github.io/NBA-Mantle/](https://joshuam0y.github.io/NBA-Mantle/)
+Play it: [https://nba-deployment.vercel.app](https://nba-deployment.vercel.app) (deployed from [ddzhang04/nba-deployment](https://github.com/ddzhang04/nba-deployment), which calls the API below for scoring)
 
 Live API: [https://nba-mantle-6-5.onrender.com/api/health](https://nba-mantle-6-5.onrender.com/api/health)
 
@@ -31,7 +31,7 @@ Similarity points come from shared seasons on the same team, shared teammates, s
 
 `nba_mantle_backend.py` loads `players_awards.json` at startup, builds the Daily and Hardcore pools, and scores guesses in process. The daily target is a SHA-256 of the UTC date, used as an index into the daily pool. Hardcore draws at random. CORS is open on the API.
 
-The Flask app serves a production React `build/` directory at `/` when that folder sits next to the app, and serves JSON under `/api`. On the Render host, `/api/health` responds and `/` returns 404, because no `build/` directory is deployed there. The frontend is hosted on GitHub Pages: `.github/workflows/pages.yml` builds `nba-frontend/` and publishes it on every push to `main` that changes the frontend. The routes are:
+The Flask app serves a production React `build/` directory at `/` when that folder sits next to the app, and serves JSON under `/api`. On the Render host, `/api/health` responds and `/` returns 404, because no `build/` directory is deployed there. The playable site is the Vercel app built from ddzhang04/nba-deployment; this repo's `nba-frontend/` is not deployed. The routes are:
 
 - `GET /api/health`
 - `GET /api/players`
