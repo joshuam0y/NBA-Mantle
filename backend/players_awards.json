@@ -15,6 +15,10 @@
       {
         "team": "MIL",
         "season": 2023
+      },
+      {
+        "team": "MIL",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -60,7 +64,15 @@
       "Jordan Nwora",
       "Sandro Mamukelashvili",
       "Jevon Carter",
-      "Wesley Matthews"
+      "Wesley Matthews",
+      "Alex Antetokounmpo",
+      "Cam Thomas",
+      "Cole Anthony",
+      "Cormac Ryan",
+      "Gary Harris",
+      "Mark Sears",
+      "Myles Turner",
+      "Ousmane Dieng"
     ],
     "teammate_years": {
       "Gary Trent Jr.": 1,
@@ -109,7 +121,7 @@
     },
     "position": "SG",
     "start_year": 2023,
-    "career_length": 3,
+    "career_length": 4,
     "draft_year": 2023,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -851,7 +863,7 @@
       "Jeff Teague",
       "Jerian Grant",
       "Jodie Meeks",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Jonathan Isaac",
       "Jonathon Simmons",
       "Jordan Bell",
@@ -1183,7 +1195,6 @@
       "AJ Griffin",
       "Abdel Nader",
       "Alize Johnson",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amen Thompson",
       "Amida Brimah",
@@ -2422,7 +2433,7 @@
       "Jeremy Richardson",
       "Jeremy Tyler",
       "Jerry Stackhouse",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Joe Johnson",
       "Joe Smith",
       "Joel Embiid",
@@ -5043,7 +5054,7 @@
       "Patrick Baldwin Jr.",
       "Richaun Holmes",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic",
@@ -5181,7 +5192,7 @@
       "Seth Curry",
       "Sharife Cooper",
       "Simone Fontecchio",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Spencer Dinwiddie",
       "T.J. Warren",
       "Terry Rozier",
@@ -5288,6 +5299,10 @@
       {
         "team": "HOU",
         "season": 2022
+      },
+      {
+        "team": "HOU",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -5331,7 +5346,14 @@
       "David Nwaba",
       "D.J. Augustin",
       "Trevelin Queen",
-      "Danuel House Jr."
+      "Danuel House Jr.",
+      "Clint Capela",
+      "Dorian Finney-Smith",
+      "Isaiah Crawford",
+      "JD Davison",
+      "Josh Okogie",
+      "Kevin Durant",
+      "Tristen Newton"
     ],
     "teammate_years": {
       "Cam Whitmore": 2,
@@ -5378,7 +5400,7 @@
     },
     "position": "C",
     "start_year": 2022,
-    "career_length": 4,
+    "career_length": 5,
     "draft_year": 2022,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -5404,7 +5426,6 @@
     ],
     "teammates": [
       "Aaron Holiday",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Boban Marjanović",
       "Cam Whitmore",
@@ -5478,7 +5499,7 @@
   "Amir Coffey": {
     "teams": [
       "LAC",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -5506,7 +5527,7 @@
         "season": 2020
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -6525,11 +6546,9 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Alex Antetokounmpo",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Brook Lopez",
       "Cam Thomas",
       "Cameron Payne",
@@ -7610,7 +7629,6 @@
       "Paolo Banchero",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Wendell Carter Jr."
     ],
     "teammate_years": {
@@ -7947,7 +7965,7 @@
       "Shake Milton",
       "Sharife Cooper",
       "Sidy Cissoko",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Skylar Mays",
       "Solomon Hill",
       "Spencer Dinwiddie",
@@ -8400,7 +8418,6 @@
       "Shake Milton",
       "T.J. Warren",
       "Taurean Prince",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Tristen Newton",
       "Troy Brown Jr.",
@@ -8596,7 +8613,7 @@
       "Russell Westbrook",
       "Ryan Rollins",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Spencer Dinwiddie",
       "Taj Gibson",
       "Thomas Bryant",
@@ -8767,7 +8784,7 @@
   "Antonio Reeves": {
     "teams": [
       "NOP",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -8775,7 +8792,7 @@
         "season": 2025
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -8819,7 +8836,7 @@
       "Tre Mann",
       "Trey Jemison",
       "Trey Murphy III",
-      "Xavier Tillman",
+      "Xavier Tillman Sr.",
       "Yves Missi",
       "Zion Williamson"
     ],
@@ -8895,9 +8912,8 @@
       "OG Anunoby",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Precious Achiuwa",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Kolek"
     ],
     "teammate_years": {
@@ -9058,7 +9074,6 @@
       "Quentin Grimes",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Shake Milton",
       "Simone Fontecchio",
       "Stanley Umude",
@@ -9389,7 +9404,7 @@
       "Rocco Zikarsky",
       "Rudy Gobert",
       "Talen Horton-Tucker",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Terry Taylor",
       "Tony Bradley",
       "Torrey Craig",
@@ -10534,7 +10549,7 @@
       "Richaun Holmes",
       "Ryan Rollins",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Trey Jemison",
@@ -11262,7 +11277,7 @@
       "Matisse Thybulle",
       "RaiQuan Gray",
       "Riley Minix",
-      "Robert Williams III",
+      "Robert Williams",
       "Romeo Langford",
       "Sandro Mamukelashvili",
       "Scoot Henderson",
@@ -11273,7 +11288,7 @@
       "Toumani Camara",
       "Tre Jones",
       "Victor Wembanyama",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen",
       "Zach Collins"
     ],
@@ -11376,6 +11391,10 @@
       {
         "team": "CHI",
         "season": 2016
+      },
+      {
+        "team": "MIL",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -11590,7 +11609,15 @@
       "Cameron Bairstow",
       "Mike Dunleavy",
       "Joakim Noah",
-      "Aaron Brooks"
+      "Aaron Brooks",
+      "Alex Antetokounmpo",
+      "Cam Thomas",
+      "Cole Anthony",
+      "Cormac Ryan",
+      "Gary Harris",
+      "Mark Sears",
+      "Myles Turner",
+      "Ousmane Dieng"
     ],
     "teammate_years": {
       "Gary Trent Jr.": 1,
@@ -11808,7 +11835,7 @@
     },
     "position": "PF",
     "start_year": 2016,
-    "career_length": 10,
+    "career_length": 11,
     "draft_year": 2016,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -11851,7 +11878,6 @@
       "Paul Reed",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Simone Fontecchio",
       "Tim Hardaway Jr.",
       "Tobias Harris",
@@ -12780,7 +12806,6 @@
       "T.J. Warren",
       "Terance Mann",
       "Terrence Ross",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Terry Taylor",
       "Thomas Bryant",
@@ -13547,7 +13572,6 @@
       "Jackson Rowe",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonathan Kuminga",
       "Kevin Knox",
       "Kevon Looney",
@@ -13826,7 +13850,6 @@
       "Desmond Bane",
       "Dillon Brooks",
       "Dusty Hannahs",
-      "GG Jackson",
       "GG Jackson II",
       "Gorgui Dieng",
       "Grayson Allen",
@@ -14302,8 +14325,7 @@
   },
   "Brandon Miller": {
     "teams": [
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -14315,7 +14337,7 @@
         "season": 2024
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -14371,7 +14393,7 @@
       "Tre Mann",
       "Vasilije Micić",
       "Wendell Moore Jr.",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "teammate_years": {
       "Josh Green": 1,
@@ -16051,7 +16073,6 @@
       "Joe Harris",
       "John Henson",
       "Jon Leuer",
-      "Jonas Valanciunas",
       "Jonas Valančiūnas",
       "Jonathan Mogbo",
       "Jontay Porter",
@@ -17238,7 +17259,7 @@
       "Patrick Baldwin Jr.",
       "Richaun Holmes",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic",
@@ -18617,7 +18638,6 @@
       "Rodney McGruder",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Saben Lee",
       "Saddiq Bey",
       "Shake Milton",
@@ -19866,7 +19886,6 @@
       "Dariq Whitehead",
       "DeJon Jarreau",
       "Desmond Bane",
-      "GG Jackson",
       "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
@@ -19956,7 +19975,7 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Alex Antetokounmpo",
       "Alondes Williams",
       "Andre Drummond",
@@ -19964,7 +19983,7 @@
       "Armoni Brooks",
       "Ben Simmons",
       "Blake Griffin",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Bruce Brown",
       "Cameron Johnson",
       "Cole Anthony",
@@ -20165,7 +20184,7 @@
       "Reed Sheppard",
       "Reggie Bullock",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Steven Adams",
       "Tari Eason",
       "Trae Young",
@@ -20325,7 +20344,7 @@
       "Jock Landale",
       "Joe Harris",
       "Jonah Bolden",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Jordan Nwora",
       "Josh Hart",
       "Josh Okogie",
@@ -21698,7 +21717,7 @@
       "Rodions Kurucs",
       "Rodney Hood",
       "Romeo Langford",
-      "Ronald Holland II",
+      "Ron Holland",
       "Rondae Hollis-Jefferson",
       "Sam Merrill",
       "Sean Kilpatrick",
@@ -22293,7 +22312,7 @@
       "Jamaree Bouyea",
       "James Harden",
       "Jeremy Sochan",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Joel Embiid",
       "Jordan Hall",
       "Jordan McLaughlin",
@@ -23862,7 +23881,7 @@
       "Jamal Murray",
       "Jay Huff",
       "Jeff Green",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "Justin Holiday",
       "KJ Simpson",
@@ -24482,7 +24501,7 @@
       "Aaron Holiday",
       "Aaron Jackson",
       "Alexey Shved",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Andrew Goudelock",
       "Austin Rivers",
@@ -24767,7 +24786,7 @@
   "Coby White": {
     "teams": [
       "CHI",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -24795,7 +24814,7 @@
         "season": 2020
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -24878,7 +24897,7 @@
       "Troy Brown Jr.",
       "Tyler Cook",
       "Wendell Carter Jr.",
-      "Xavier Tillman",
+      "Xavier Tillman Sr.",
       "Zach Collins",
       "Zach LaVine"
     ],
@@ -25549,7 +25568,7 @@
       "Quentin Grimes",
       "Reece Beekman",
       "Richaun Holmes",
-      "Ronald Holland II",
+      "Ron Holland",
       "Sasha Vezenkov",
       "Shake Milton",
       "Sidy Cissoko",
@@ -25731,7 +25750,7 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Aaron Gordon",
       "Admiral Schofield",
       "Al-Farouq Aminu",
@@ -25740,7 +25759,7 @@
       "Andre Jackson Jr.",
       "Anthony Black",
       "B.J. Johnson",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Bol Bol",
       "Caleb Houstan",
       "Cam Thomas",
@@ -26369,7 +26388,7 @@
       "Torrey Craig",
       "Tre Jones",
       "Trey Jemison",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Tristen Newton",
       "Tyrese Maxey",
       "Ulrich Chomche",
@@ -26543,8 +26562,7 @@
   "Collin Gillespie": {
     "teams": [
       "DEN",
-      "PHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -26556,7 +26574,7 @@
         "season": 2024
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -28214,7 +28232,7 @@
       "Shake Milton",
       "Sharife Cooper",
       "Sidy Cissoko",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Skylar Mays",
       "Solomon Hill",
       "Spencer Dinwiddie",
@@ -28782,7 +28800,7 @@
       "Daniel Gafford",
       "Daniel Theis",
       "Danuel House Jr.",
-      "Dario Saric",
+      "Dario Šarić",
       "David Nwaba",
       "De'Aaron Fox",
       "De'Andre Hunter",
@@ -29164,7 +29182,7 @@
       "Caris LeVert",
       "Clint Capela",
       "DaQuan Jeffries",
-      "Dario Saric",
+      "Dario Šarić",
       "David Roddy",
       "De'Andre Hunter",
       "DeMar DeRozan",
@@ -31890,7 +31908,6 @@
       "Paul Reed",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Simone Fontecchio",
       "Tim Hardaway Jr.",
       "Tobias Harris",
@@ -32340,7 +32357,8 @@
       "PHO",
       "PHI",
       "DEN",
-      "TOT"
+      "TOT",
+      "SAC"
     ],
     "seasons": [
       {
@@ -32382,6 +32400,10 @@
       {
         "team": "PHI",
         "season": 2017
+      },
+      {
+        "team": "SAC",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -32647,7 +32669,25 @@
       "Justin Harper",
       "Tiago Splitter",
       "Gerald Henderson",
-      "Shawn Long"
+      "Shawn Long",
+      "DaQuan Jeffries",
+      "Daeqwon Plowden",
+      "De'Andre Hunter",
+      "DeMar DeRozan",
+      "Devin Carter",
+      "Domantas Sabonis",
+      "Doug McDermott",
+      "Drew Eubanks",
+      "Dylan Cardwell",
+      "Isaiah Stevens",
+      "Keegan Murray",
+      "Killian Hayes",
+      "Malik Monk",
+      "Maxime Raynaud",
+      "Nique Clifford",
+      "Patrick Baldwin Jr.",
+      "Precious Achiuwa",
+      "Zach LaVine"
     ],
     "teammate_years": {
       "Jalen Pickett": 1,
@@ -32964,7 +33004,7 @@
       "Dennis Smith Jr.",
       "Dorian Finney-Smith",
       "Drew Timme",
-      "GG Jackson",
+      "GG Jackson II",
       "Harry Giles",
       "Ja Morant",
       "Jacob Gilyard",
@@ -33579,7 +33619,6 @@
       "Jock Landale",
       "Joel Embiid",
       "John Konchar",
-      "Jonas Valanciunas",
       "Jonas Valančiūnas",
       "Jordan Goodwin",
       "Jordan McLaughlin",
@@ -34301,8 +34340,7 @@
   },
   "Day'Ron Sharpe": {
     "teams": [
-      "BRK",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -34322,7 +34360,7 @@
         "season": 2022
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -34993,7 +35031,7 @@
       "Daeqwon Plowden",
       "Damian Jones",
       "Danilo Gallinari",
-      "Dario Saric",
+      "Dario Šarić",
       "Darius Garland",
       "David Roddy",
       "Davion Mitchell",
@@ -35393,7 +35431,6 @@
       "Jeff Dowtin",
       "Jimmer Fredette",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Joel Embiid",
       "John Konchar",
       "Jon Teske",
@@ -36593,7 +36630,7 @@
       "Daeqwon Plowden",
       "Dalen Terry",
       "Dante Cunningham",
-      "Dario Saric",
+      "Dario Šarić",
       "David Andersen",
       "De'Aaron Fox",
       "De'Andre Hunter",
@@ -38664,7 +38701,6 @@
       "Rayan Rupert",
       "Richaun Holmes",
       "Robert Williams",
-      "Robert Williams III",
       "Robin Lopez",
       "Rui Hachimura",
       "Russell Westbrook",
@@ -38684,7 +38720,7 @@
       "Troy Brown Jr.",
       "Tyus Jones",
       "Vernon Carey Jr.",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Will Barton",
       "Xavier Cooks",
       "Yang Hansen"
@@ -40811,7 +40847,7 @@
       "Timmy Allen",
       "Tosan Evbuomwan",
       "Trey Jemison",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Tyrell Terry",
       "Tyus Jones",
       "Vince Williams Jr.",
@@ -40909,8 +40945,7 @@
   },
   "Devin Booker": {
     "teams": [
-      "PHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -40954,7 +40989,7 @@
         "season": 2016
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -41274,7 +41309,7 @@
       "Colby Jones",
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "De'Aaron Fox",
       "De'Andre Hunter",
       "DeMar DeRozan",
@@ -41515,7 +41550,7 @@
     "teams": [
       "MEM",
       "HOU",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -41551,7 +41586,7 @@
         "season": 2018
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -41840,9 +41875,9 @@
       "Mohamed Diawara",
       "OG Anunoby",
       "Ousmane Dieng",
-      "Pacôme Dadiet",
+      "Pacome Dadiet",
       "Shai Gilgeous-Alexander",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Kolek"
     ],
     "teammate_years": {
@@ -41968,7 +42003,7 @@
       "Damien Wilkins",
       "Daniel Theis",
       "Danuel House Jr.",
-      "Dario Saric",
+      "Dario Šarić",
       "Darren Collison",
       "Davion Mitchell",
       "Davon Reed",
@@ -42547,13 +42582,12 @@
       "Matisse Thybulle",
       "Rayan Rupert",
       "Robert Williams",
-      "Robert Williams III",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Taze Moore",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "teammate_years": {
@@ -43094,7 +43128,6 @@
       "Sterling Brown",
       "Taj Gibson",
       "Terence Davis",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Thaddeus Young",
       "Thanasis Antetokounmpo",
@@ -43405,7 +43438,7 @@
       "Alex Len",
       "Alex Reese",
       "Alondes Williams",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Andrew Bogut",
       "Andrew Wiggins",
@@ -44073,7 +44106,7 @@
       "Daniel Theis",
       "Danilo Gallinari",
       "Dante Cunningham",
-      "Dario Saric",
+      "Dario Šarić",
       "Darius Bazley",
       "Darren Collison",
       "David Duke Jr.",
@@ -44826,7 +44859,6 @@
       "Jermaine O'Neal",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonas Jerebko",
       "Jonathan Kuminga",
       "Jordan Bell",
@@ -45182,7 +45214,7 @@
       "Daniel Theis",
       "Dante Cunningham",
       "Danuel House Jr.",
-      "Dario Saric",
+      "Dario Šarić",
       "David Roddy",
       "Davion Mitchell",
       "De'Aaron Fox",
@@ -45678,7 +45710,7 @@
   "Drew Peterson": {
     "teams": [
       "BOS",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -45690,7 +45722,7 @@
         "season": 2024
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -45732,7 +45764,6 @@
       "Torrey Craig",
       "Tosan Evbuomwan",
       "Tre Mann",
-      "Xavier Tillman",
       "Xavier Tillman Sr."
     ],
     "teammate_years": {
@@ -46240,7 +46271,7 @@
       "Precious Achiuwa",
       "R.J. Hampton",
       "Rodney McGruder",
-      "Ronald Holland II",
+      "Ron Holland",
       "Ryan Anderson",
       "Solomon Hill",
       "Terry Rozier",
@@ -46382,14 +46413,13 @@
       "Moses Brown",
       "Rayan Rupert",
       "Robert Williams",
-      "Robert Williams III",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Skylar Mays",
       "Taze Moore",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "teammate_years": {
@@ -47067,7 +47097,7 @@
     "teams": [
       "NOP",
       "CHI",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -47079,7 +47109,7 @@
         "season": 2024
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -48121,7 +48151,7 @@
       "Rocco Zikarsky",
       "Rudy Gobert",
       "T.J. McConnell",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Thomas Bryant",
       "Tony Bradley",
       "Tristen Newton",
@@ -49149,7 +49179,6 @@
       "Tim Frazier",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Wendell Carter Jr."
     ],
     "teammate_years": {
@@ -49464,6 +49493,10 @@
       {
         "team": "MEM",
         "season": 2024
+      },
+      {
+        "team": "MEM",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -49506,7 +49539,23 @@
       "Zavier Simpson",
       "Trey Jemison",
       "Jack White",
-      "Timmy Allen"
+      "Timmy Allen",
+      "Adama Bal",
+      "Cedric Coward",
+      "Dariq Whitehead",
+      "Jahmai Mashack",
+      "Javon Small",
+      "Kentavious Caldwell-Pope",
+      "Lawson Lovering",
+      "Lucas Williamson",
+      "Olivier-Maxence Prosper",
+      "Rayan Rupert",
+      "Taj Gibson",
+      "Taylor Hendricks",
+      "Toby Okani",
+      "Ty Jerome",
+      "Tyler Burton",
+      "Walter Clayton Jr."
     ],
     "teammate_years": {
       "Marvin Bagley III": 1,
@@ -49552,7 +49601,7 @@
     },
     "position": "PF",
     "start_year": 2024,
-    "career_length": 2,
+    "career_length": 3,
     "draft_year": 2024,
     "all_star_seasons": [],
     "all_team_selections": [
@@ -51232,7 +51281,7 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Aaron Gordon",
       "Admiral Schofield",
       "Al-Farouq Aminu",
@@ -51250,7 +51299,7 @@
       "B.J. Johnson",
       "Ben McLemore",
       "Blake Griffin",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Bol Bol",
       "Brad Wanamaker",
       "Brandon Goodwin",
@@ -51790,7 +51839,6 @@
       "Jerian Grant",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Joe Johnson",
       "Joel Bolomboy",
       "John Butler",
@@ -52261,7 +52309,6 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Aaron Gordon",
       "Al-Farouq Aminu",
@@ -52278,7 +52325,6 @@
       "Ben McLemore",
       "Blake Griffin",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Brad Wanamaker",
       "Brodric Thomas",
       "Brook Lopez",
@@ -53164,13 +53210,11 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Alex Antetokounmpo",
       "Andre Jackson Jr.",
       "Axel Toupane",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Bonzie Colson",
       "Brandon Jennings",
       "Brandon Knight",
@@ -53730,7 +53774,6 @@
       "Trevelin Queen",
       "Tristan Da Silva",
       "Tristan Thompson",
-      "Tristan da Silva",
       "Tyrese Haliburton",
       "Victor Oladipo",
       "Wendell Carter Jr.",
@@ -54006,8 +54049,7 @@
       "BOS",
       "TOT",
       "DAL",
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -54039,7 +54081,7 @@
         "season": 2020
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -54214,7 +54256,6 @@
       "Vasilije Micić",
       "Vincent Poirier",
       "Wendell Moore Jr.",
-      "Xavier Tillman",
       "Xavier Tillman Sr.",
       "Yuta Watanabe"
     ],
@@ -54396,8 +54437,7 @@
       "UTA",
       "MEM",
       "MIL",
-      "PHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -54429,7 +54469,7 @@
         "season": 2019
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -54860,7 +54900,6 @@
       "Jackson Rowe",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonathan Kuminga",
       "Kevin Knox",
       "Kevon Looney",
@@ -55571,7 +55610,7 @@
     "teams": [
       "MIA",
       "PHI",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -55595,7 +55634,7 @@
         "season": 2019
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -55961,7 +56000,7 @@
       "Jalen Pickett",
       "Jamal Murray",
       "Jay Huff",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "Justin Holiday",
       "KJ Simpson",
@@ -56403,7 +56442,7 @@
       "Mason Jones",
       "Orlando Robinson",
       "Paul Reed",
-      "Ronald Holland II",
+      "Ron Holland",
       "Skal Labissière",
       "Terence Davis",
       "Terry Taylor",
@@ -56736,7 +56775,7 @@
     "teammates": [
       "Aaron Holiday",
       "Alex Len",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Clint Capela",
       "Colby Jones",
@@ -57782,7 +57821,7 @@
       "Bam Adebayo",
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "Davion Mitchell",
       "De'Andre Hunter",
       "DeMar DeRozan",
@@ -57946,7 +57985,6 @@
       "Rodney McGruder",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Saben Lee",
       "Saddiq Bey",
       "Sekou Doumbouya",
@@ -58692,7 +58730,7 @@
     "teammates": [
       "Aaron Holiday",
       "Al Horford",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Baylor Scheierman",
       "Blake Griffin",
@@ -59155,7 +59193,6 @@
       "Desmond Bane",
       "Dillon Brooks",
       "Dusty Hannahs",
-      "GG Jackson",
       "GG Jackson II",
       "Gorgui Dieng",
       "Grayson Allen",
@@ -59428,7 +59465,6 @@
     ],
     "teammates": [
       "Aaron Holiday",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amen Thompson",
       "Boban Marjanović",
@@ -60160,7 +60196,7 @@
       "Richaun Holmes",
       "Seth Curry",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Spencer Dinwiddie",
       "Theo Pinson",
       "Tim Hardaway Jr.",
@@ -60473,7 +60509,6 @@
       "Shake Milton",
       "T.J. Warren",
       "Taurean Prince",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Tristen Newton",
       "Troy Brown Jr.",
@@ -61834,7 +61869,6 @@
     ],
     "teammates": [
       "Aaron Holiday",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amen Thompson",
       "Anthony Lamb",
@@ -63495,7 +63529,6 @@
       "Obi Toppin",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Precious Achiuwa",
       "Quentin Grimes",
       "RJ Barrett",
@@ -63514,7 +63547,7 @@
       "Tim Hardaway Jr.",
       "Trevor Keels",
       "Trey Burke",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Bey",
       "Tyler Kolek",
       "Tyrell Terry",
@@ -63711,7 +63744,6 @@
       "Rodney McGruder",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Saddiq Bey",
       "Shake Milton",
       "Simone Fontecchio",
@@ -63795,7 +63827,7 @@
   "Jalen Green": {
     "teams": [
       "HOU",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -63815,7 +63847,7 @@
         "season": 2022
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -64783,7 +64815,7 @@
       "Hunter Tyson",
       "Jamal Murray",
       "Jay Huff",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "Justin Holiday",
       "KJ Simpson",
@@ -65302,7 +65334,6 @@
       "Tim Frazier",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Wendell Carter Jr."
     ],
     "teammate_years": {
@@ -65485,8 +65516,7 @@
   },
   "Jalen Wilson": {
     "teams": [
-      "BRK",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -65498,7 +65528,7 @@
         "season": 2024
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -65678,7 +65708,7 @@
       "Thomas Bryant",
       "Trey Jemison",
       "Trey Murphy III",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Tyler Herro",
       "Udonis Haslem",
       "Victor Oladipo",
@@ -65832,7 +65862,7 @@
       "Jeff Green",
       "Jerami Grant",
       "Johnny O'Bryant",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Jordan McRae",
       "Juancho Hernangómez",
       "Julian Strawther",
@@ -66055,7 +66085,7 @@
       "SAS",
       "POR",
       "TOT",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -66079,7 +66109,7 @@
         "season": 2023
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -71065,7 +71095,7 @@
       "Rodions Kurucs",
       "Rodney Hood",
       "Romeo Langford",
-      "Ronald Holland II",
+      "Ron Holland",
       "Ryan Arcidiacono",
       "Sam Merrill",
       "Semi Ojeleye",
@@ -72075,7 +72105,6 @@
       "Rob Dillingham",
       "Rocco Zikarsky",
       "Rudy Gobert",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Tristen Newton",
       "Zyon Pullin"
@@ -72856,7 +72885,6 @@
       "Dariq Whitehead",
       "DeJon Jarreau",
       "Desmond Bane",
-      "GG Jackson",
       "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
@@ -74123,7 +74151,6 @@
       "Alize Johnson",
       "Allen Crabbe",
       "Alonzo Gee",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amar'e Stoudemire",
       "Amen Thompson",
@@ -75270,7 +75297,6 @@
       "Richaun Holmes",
       "Robert Covington",
       "Robert Williams",
-      "Robert Williams III",
       "Rodney McGruder",
       "Roy Hibbert",
       "Russell Westbrook",
@@ -75315,7 +75341,7 @@
       "Tyreke Evans",
       "Victor Oladipo",
       "Vlatko Čančar",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Wayne Ellington",
       "Wayne Selden",
       "Will Barton",
@@ -75802,7 +75828,7 @@
       "Mitchell Robinson",
       "Mohamed Diawara",
       "OG Anunoby",
-      "Pacôme Dadiet",
+      "Pacome Dadiet",
       "RaiQuan Gray",
       "Riley Minix",
       "Romeo Langford",
@@ -75811,7 +75837,7 @@
       "Stanley Johnson",
       "Stephon Castle",
       "Tre Jones",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Kolek",
       "Victor Wembanyama",
       "Zach Collins"
@@ -75903,7 +75929,6 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Alec Burks",
       "Alex Antetokounmpo",
@@ -75916,7 +75941,6 @@
       "Ariel Hukporti",
       "Ben Simmons",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Bogdan Bogdanović",
       "Bojan Bogdanović",
       "Bones Hyland",
@@ -76315,7 +76339,6 @@
       "Paolo Banchero",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Wendell Carter Jr."
     ],
     "teammate_years": {
@@ -76601,7 +76624,7 @@
       "Tremont Waters",
       "Trey Lyles",
       "Tristan Thompson",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Ty Jerome",
       "Ty-Shon Alexander",
       "Tyler Dorsey",
@@ -76905,6 +76928,10 @@
       {
         "team": "CHI",
         "season": 2012
+      },
+      {
+        "team": "GSW",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -77203,7 +77230,15 @@
       "Brian Scalabrine",
       "Ömer Aşık",
       "C.J. Watson",
-      "John Lucas III"
+      "John Lucas III",
+      "Al Horford",
+      "Charles Bassey",
+      "Kristaps Porziņģis",
+      "LJ Cryer",
+      "Malevy Leons",
+      "Nate Williams",
+      "Seth Curry",
+      "Will Richard"
     ],
     "teammate_years": {
       "Javonte Green": 1,
@@ -77505,7 +77540,7 @@
     },
     "position": "SF",
     "start_year": 2012,
-    "career_length": 14,
+    "career_length": 15,
     "draft_year": 2012,
     "all_star_seasons": [
       2022,
@@ -77934,7 +77969,6 @@
       "Shelvin Mack",
       "Stanton Kidd",
       "Steve Novak",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Thabo Sefolosha",
       "Thanasis Antetokounmpo",
@@ -79584,7 +79618,7 @@
       "Svi Mykhailiuk",
       "Talen Horton-Tucker",
       "Taylor Hendricks",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Udoka Azubuike",
       "Walker Kessler",
       "Zyon Pullin"
@@ -79647,7 +79681,8 @@
       "WAS",
       "SAC",
       "MEM",
-      "TOT"
+      "TOT",
+      "DEN"
     ],
     "seasons": [
       {
@@ -79709,6 +79744,10 @@
       {
         "team": "TOR",
         "season": 2013
+      },
+      {
+        "team": "DEN",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -80021,7 +80060,21 @@
       "Mickaël Piétrus",
       "Ed Davis",
       "Andrea Bargnani",
-      "Alan Anderson"
+      "Alan Anderson",
+      "Aaron Gordon",
+      "Cameron Johnson",
+      "Christian Braun",
+      "Curtis Jones",
+      "DaRon Holmes II",
+      "Hunter Tyson",
+      "Jalen Pickett",
+      "Jamal Murray",
+      "Julian Strawther",
+      "KJ Simpson",
+      "Nikola Jokić",
+      "Peyton Watson",
+      "Spencer Jones",
+      "Zeke Nnaji"
     ],
     "teammate_years": {
       "Javonte Green": 1,
@@ -80337,7 +80390,7 @@
     },
     "position": "C",
     "start_year": 2013,
-    "career_length": 13,
+    "career_length": 14,
     "draft_year": 2013,
     "all_star_seasons": [],
     "all_team_selections": [
@@ -80444,7 +80497,6 @@
       "Terrence Ross",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Troy Caupain",
       "Vic Law",
       "Wendell Carter Jr.",
@@ -81012,7 +81064,7 @@
       "Ochai Agbaji",
       "Omer Yurtseven",
       "Oscar Tshiebwe",
-      "Pacôme Dadiet",
+      "Pacome Dadiet",
       "Patrick McCaw",
       "Patty Mills",
       "Paul Watson",
@@ -81052,7 +81104,7 @@
       "Trevor Ariza",
       "Trevor Booker",
       "Trey Burke",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tristan Thompson",
       "Troy Daniels",
       "Troy Williams",
@@ -81349,8 +81401,7 @@
       "WAS",
       "LAL",
       "MEM",
-      "TOT",
-      "PHX"
+      "TOT"
     ],
     "seasons": [
       {
@@ -81374,7 +81425,7 @@
         "season": 2022
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -82711,11 +82762,10 @@
       "Naji Marshall",
       "Nickeil Alexander-Walker",
       "OG Anunoby",
-      "Pacôme Dadiet",
+      "Pacome Dadiet",
       "Tomáš Satoranský",
       "Tony Snell",
       "Trey Jemison",
-      "Trey Jemison III",
       "Trey Murphy III",
       "Tyler Kolek",
       "Tyrone Wallace",
@@ -83088,8 +83138,7 @@
   "Josh Green": {
     "teams": [
       "DAL",
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -83113,7 +83162,7 @@
         "season": 2021
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -83211,7 +83260,7 @@
       "Wendell Moore Jr.",
       "Wes Iwundu",
       "Willie Cauley-Stein",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "teammate_years": {
       "KJ Simpson": 1,
@@ -83571,7 +83620,6 @@
       "Obi Toppin",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Patrick Beverley",
       "Paul Millsap",
       "Precious Achiuwa",
@@ -83618,7 +83666,7 @@
       "Tremont Waters",
       "Trendon Watford",
       "Trevor Keels",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Trey Lyles",
       "Trey Murphy III",
       "Tristan Thompson",
@@ -83926,7 +83974,7 @@
   "Josh Minott": {
     "teams": [
       "MIN",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -83942,7 +83990,7 @@
         "season": 2023
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -84101,7 +84149,7 @@
       "Alex Len",
       "Alex Reese",
       "Allen Crabbe",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Andrew Wiggins",
       "Anthony Davis",
@@ -85370,7 +85418,7 @@
       "Rajon Rondo",
       "Rayjon Tucker",
       "Reggie Williams",
-      "Robert Williams III",
+      "Robert Williams",
       "Rodions Kurucs",
       "Rodney Carney",
       "Rodney Hood",
@@ -85403,7 +85451,7 @@
       "Torrey Craig",
       "Toumani Camara",
       "Tyreke Evans",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Walt Lemon Jr.",
       "Wayne Selden",
       "Wesley Johnson",
@@ -85994,7 +86042,7 @@
       "Rocco Zikarsky",
       "Rudy Gobert",
       "Talen Horton-Tucker",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Terry Taylor",
       "Torrey Craig",
       "Tre Jones",
@@ -86075,7 +86123,7 @@
       "Jalen Pickett",
       "Jamal Murray",
       "Jay Huff",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Justin Holiday",
       "KJ Simpson",
       "Kentavious Caldwell-Pope",
@@ -86309,7 +86357,6 @@
       "Svi Mykhailiuk",
       "Taj Gibson",
       "Tarik Black",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Theo Pinson",
       "Thomas Bryant",
@@ -86663,7 +86710,7 @@
       "Sandro Mamukelashvili",
       "Scottie Barnes",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Spencer Dinwiddie",
       "Svi Mykhailiuk",
       "T.J. Warren",
@@ -88161,7 +88208,7 @@
       "Jamal Murray",
       "Jared Rhoden",
       "Jaylen Sims",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Josh Green",
       "Josh Okogie",
       "Julian Strawther",
@@ -88664,7 +88711,6 @@
       "Omri Casspi",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Patrick Beverley",
       "Precious Achiuwa",
       "Ricky Rubio",
@@ -88678,7 +88724,7 @@
       "Taurean Prince",
       "Tayshaun Prince",
       "Treveon Graham",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Troy Brown Jr.",
       "Tyler Kolek",
       "Tyus Jones",
@@ -89456,7 +89502,7 @@
       "Colby Jones",
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "Davion Mitchell",
       "De'Aaron Fox",
       "De'Andre Hunter",
@@ -91651,7 +91697,7 @@
       "Dāvis Bertāns",
       "Ersan İlyasova",
       "Franz Wagner",
-      "GG Jackson",
+      "GG Jackson II",
       "Gary Harris",
       "Gary Payton II",
       "Gigi Datome",
@@ -92933,7 +92979,7 @@
       "Alfonzo McKinnie",
       "Alize Johnson",
       "Alondes Williams",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Anderson Varejão",
       "Andre Drummond",
@@ -93726,7 +93772,7 @@
       "Rajon Rondo",
       "Reece Beekman",
       "Richaun Holmes",
-      "Ronald Holland II",
+      "Ron Holland",
       "Sasha Vezenkov",
       "Shake Milton",
       "Sharife Cooper",
@@ -95283,9 +95329,8 @@
       "OG Anunoby",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Precious Achiuwa",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Kolek"
     ],
     "teammate_years": {
@@ -95358,7 +95403,6 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Alex Antetokounmpo",
       "Alex Len",
@@ -95378,7 +95422,6 @@
       "Ben Simmons",
       "Boban Marjanović",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Bogdan Bogdanović",
       "Bones Hyland",
       "Brandon Knight",
@@ -96712,7 +96755,7 @@
       "DaQuan Jeffries",
       "Daeqwon Plowden",
       "Danilo Gallinari",
-      "Dario Saric",
+      "Dario Šarić",
       "Dariq Whitehead",
       "Day'Ron Sharpe",
       "De'Andre Hunter",
@@ -97863,14 +97906,13 @@
       "Moses Brown",
       "Rayan Rupert",
       "Robert Williams",
-      "Robert Williams III",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Skylar Mays",
       "Taze Moore",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "teammate_years": {
@@ -98063,7 +98105,7 @@
       "Jerian Grant",
       "Jevon Carter",
       "Jimmer Fredette",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Joakim Noah",
       "Joel Ayayi",
       "Johnny Davis",
@@ -98681,7 +98723,7 @@
       "T.J. Warren",
       "Taurean Prince",
       "Terance Mann",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Terry Rozier",
       "Thomas Bryant",
       "Tiago Splitter",
@@ -99075,7 +99117,6 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Aaron Holiday",
       "Alex Antetokounmpo",
@@ -99097,7 +99138,6 @@
       "Ben Simmons",
       "Bilal Coulibaly",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Bogdan Bogdanović",
       "Bones Hyland",
       "Brad Wanamaker",
@@ -101252,7 +101292,7 @@
       "Patrick Baldwin Jr.",
       "Richaun Holmes",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic",
@@ -101293,8 +101333,7 @@
   },
   "LaMelo Ball": {
     "teams": [
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -101318,7 +101357,7 @@
         "season": 2021
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -101395,7 +101434,7 @@
       "Vernon Carey Jr.",
       "Wendell Moore Jr.",
       "Xavier Sneed",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "teammate_years": {
       "Josh Green": 1,
@@ -102057,7 +102096,6 @@
       "Otto Porter Jr.",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Paris Bass",
       "Patrick Baldwin Jr.",
       "Patrick Beverley",
@@ -102102,7 +102140,6 @@
       "Trevor Ariza",
       "Trey Burke",
       "Trey Jemison",
-      "Trey Jemison III",
       "Tristan Vukcevic",
       "Tyler Cook",
       "Tyler Dorsey",
@@ -108248,7 +108285,7 @@
       "Sandro Mamukelashvili",
       "Sharife Cooper",
       "Sidy Cissoko",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Stanley Johnson",
       "Stephon Castle",
       "Trae Young",
@@ -108690,7 +108727,7 @@
       "Isaiah Joe",
       "Jalen Williams",
       "Jaylin Williams",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Kenrich Williams",
       "Kristaps Porziņģis",
       "LJ Cryer",
@@ -109331,7 +109368,7 @@
       "D.J. Augustin",
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "Darren Collison",
       "Davion Mitchell",
       "De'Aaron Fox",
@@ -110146,7 +110183,6 @@
       "Quentin Grimes",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Shake Milton",
       "Simone Fontecchio",
       "Stanley Umude",
@@ -110750,7 +110786,7 @@
   "Mark Williams": {
     "teams": [
       "CHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -110766,7 +110802,7 @@
         "season": 2023
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -114225,7 +114261,6 @@
       "Rayjon Tucker",
       "Reggie Jackson",
       "Robert Williams",
-      "Robert Williams III",
       "Rui Hachimura",
       "Russell Westbrook",
       "Ryan Arcidiacono",
@@ -114255,7 +114290,7 @@
       "Tyler Johnson",
       "Tyrese Maxey",
       "Vincent Poirier",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Will Barton",
       "Willie Cauley-Stein",
       "Yang Hansen",
@@ -116036,7 +116071,7 @@
   "Michael Porter Jr.": {
     "teams": [
       "DEN",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -116064,7 +116099,7 @@
         "season": 2020
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -116401,7 +116436,6 @@
       "OG Anunoby",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Paris Bass",
       "Patrick Beverley",
       "Patty Mills",
@@ -116432,7 +116466,7 @@
       "Torrey Craig",
       "Trendon Watford",
       "Trevor Ariza",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Troy Daniels",
       "Ty Jerome",
       "Ty-Shon Alexander",
@@ -116964,7 +116998,6 @@
       "Taurean Prince",
       "Tayshaun Prince",
       "Terrence Ross",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Terry Taylor",
       "Thomas Bryant",
@@ -117299,8 +117332,7 @@
   },
   "Miles Bridges": {
     "teams": [
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -117328,7 +117360,7 @@
         "season": 2019
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -117413,7 +117445,7 @@
       "Vernon Carey Jr.",
       "Wendell Moore Jr.",
       "Willy Hernangómez",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "teammate_years": {
       "Josh Green": 1,
@@ -117568,7 +117600,6 @@
       "Obi Toppin",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Precious Achiuwa",
       "Quentin Grimes",
       "RJ Barrett",
@@ -117577,7 +117608,7 @@
       "Svi Mykhailiuk",
       "Taj Gibson",
       "Trevor Keels",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Hall",
       "Tyler Kolek",
       "Wayne Selden"
@@ -117809,7 +117840,6 @@
       "Obi Toppin",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Precious Achiuwa",
       "Quentin Grimes",
       "RJ Barrett",
@@ -117823,7 +117853,7 @@
       "Tim Hardaway Jr.",
       "Trevor Keels",
       "Trey Burke",
-      "Trey Jemison III",
+      "Trey Jemison",
       "Tyler Hall",
       "Tyler Kolek",
       "Wayne Ellington",
@@ -119198,7 +119228,6 @@
       "Trevelin Queen",
       "Tristan Da Silva",
       "Tristan Thompson",
-      "Tristan da Silva",
       "Troy Brown Jr.",
       "Tyler Cook",
       "Tyson Chandler",
@@ -120200,7 +120229,6 @@
       "Jeff Dowtin",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonathan Kuminga",
       "Jordan Poole",
       "Juan Toscano-Anderson",
@@ -120393,8 +120421,7 @@
   "Moussa Diabaté": {
     "teams": [
       "LAC",
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -120410,7 +120437,7 @@
         "season": 2023
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -120478,7 +120505,7 @@
       "Vasilije Micić",
       "Wendell Moore Jr.",
       "Xavier Moon",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "teammate_years": {
       "Josh Green": 1,
@@ -120595,7 +120622,7 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Aaron Brooks",
       "Aaron Holiday",
       "Aaron Nesmith",
@@ -120610,7 +120637,7 @@
       "Ben Moore",
       "Ben Sheppard",
       "Bennedict Mathurin",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Bojan Bogdanović",
       "Brad Wanamaker",
       "Brian Bowen",
@@ -121274,7 +121301,6 @@
       "Shake Milton",
       "T.J. Warren",
       "Taurean Prince",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Treveon Graham",
       "Tristen Newton",
@@ -121518,8 +121544,7 @@
   },
   "Nic Claxton": {
     "teams": [
-      "BRK",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -121547,7 +121572,7 @@
         "season": 2020
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -123507,7 +123532,7 @@
       "Jerami Grant",
       "Joffrey Lauvergne",
       "Johnny O'Bryant",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Jordan McRae",
       "Juancho Hernangómez",
       "Julian Strawther",
@@ -124349,8 +124374,7 @@
   },
   "Noah Clowney": {
     "teams": [
-      "BRK",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -124362,7 +124386,7 @@
         "season": 2024
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -125241,7 +125265,6 @@
       "P.J. Tucker",
       "P.J. Washington",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Pascal Siakam",
       "Patrick Beverley",
       "Patrick McCaw",
@@ -125278,7 +125301,6 @@
       "Tre Mann",
       "Tremont Waters",
       "Trey Jemison",
-      "Trey Jemison III",
       "Troy Brown Jr.",
       "Tyler Kolek",
       "Vasilije Micić",
@@ -125664,7 +125686,7 @@
       "UTA",
       "TOR",
       "TOT",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -125684,7 +125706,7 @@
         "season": 2023
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -126020,7 +126042,7 @@
       "Derrick Jones Jr.",
       "Dexter Dennis",
       "Dwight Powell",
-      "GG Jackson",
+      "GG Jackson II",
       "Grant Williams",
       "Greg Brown III",
       "Ja Morant",
@@ -126445,7 +126467,7 @@
       "Tre Jones",
       "Trey Jemison",
       "Trey Lyles",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Tristen Newton",
       "Tyler Herro",
       "Udonis Haslem",
@@ -126989,8 +127011,7 @@
   },
   "Oso Ighodaro": {
     "teams": [
-      "PHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -126998,7 +127019,7 @@
         "season": 2025
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -127089,7 +127110,7 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Aaron Wiggins",
       "Adam Flagler",
       "Ajay Mitchell",
@@ -127100,7 +127121,7 @@
       "Alex Reese",
       "Andre Jackson Jr.",
       "Bismack Biyombo",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Branden Carlson",
       "Cam Thomas",
       "Cason Wallace",
@@ -128689,7 +128710,7 @@
   "PJ Hall": {
     "teams": [
       "DEN",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -128697,7 +128718,7 @@
         "season": 2025
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -128734,7 +128755,7 @@
       "Tre Mann",
       "Trey Alexander",
       "Vlatko Čančar",
-      "Xavier Tillman",
+      "Xavier Tillman Sr.",
       "Zeke Nnaji"
     ],
     "teammate_years": {
@@ -128771,6 +128792,10 @@
       {
         "team": "NYK",
         "season": 2025
+      },
+      {
+        "team": "NYK",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -128793,7 +128818,13 @@
       "P.J. Tucker",
       "Miles McBride",
       "Kevin McCullar Jr.",
-      "Cameron Payne"
+      "Cameron Payne",
+      "Dillon Jones",
+      "Jeremy Sochan",
+      "Jordan Clarkson",
+      "Jose Alvarado",
+      "Mohamed Diawara",
+      "Trey Jemison"
     ],
     "teammate_years": {
       "Anton Watson": 1,
@@ -128819,7 +128850,7 @@
     },
     "position": "SG",
     "start_year": 2025,
-    "career_length": 1,
+    "career_length": 2,
     "draft_year": 2025,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -128882,7 +128913,6 @@
       "Terrence Ross",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Wendell Carter Jr."
     ],
     "teammate_years": {
@@ -129383,7 +129413,7 @@
     "teams": [
       "MIL",
       "POR",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -129427,7 +129457,7 @@
         "season": 2016
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -129560,7 +129590,7 @@
       "Tyler Smith",
       "Wade Baldwin",
       "Wesley Matthews",
-      "Xavier Tillman",
+      "Xavier Tillman Sr.",
       "Zach Collins"
     ],
     "teammate_years": {
@@ -129721,7 +129751,6 @@
       "Jackson Rowe",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonathan Kuminga",
       "Kevin Knox",
       "Kevon Looney",
@@ -129844,7 +129873,7 @@
       "Daeqwon Plowden",
       "Daniel Gafford",
       "Danilo Gallinari",
-      "Dario Saric",
+      "Dario Šarić",
       "David Roddy",
       "Davion Mitchell",
       "De'Aaron Fox",
@@ -131587,7 +131616,6 @@
       "Robert Covington",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Saben Lee",
       "Seth Curry",
       "Shake Milton",
@@ -131965,7 +131993,6 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Adem Bona",
       "Alex Antetokounmpo",
@@ -131977,7 +132004,6 @@
       "Anthony Davis",
       "Ben Simmons",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Bogdan Bogdanović",
       "Bones Hyland",
       "Brook Lopez",
@@ -132285,7 +132311,7 @@
       "Jamal Murray",
       "Jay Huff",
       "Jeff Green",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "Justin Holiday",
       "KJ Simpson",
@@ -132489,7 +132515,7 @@
       "Daniel Oturu",
       "Daniel Theis",
       "Danilo Gallinari",
-      "Dario Saric",
+      "Dario Šarić",
       "Darius Bazley",
       "David Johnson",
       "David Roddy",
@@ -133523,7 +133549,6 @@
       "Gui Santos",
       "Jackson Rowe",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonathan Kuminga",
       "Kevin Knox",
       "Kevon Looney",
@@ -134050,7 +134075,7 @@
       "Deni Avdija",
       "Donovan Clingan",
       "Duop Reath",
-      "GG Jackson",
+      "GG Jackson II",
       "Ibou Badji",
       "Ish Wainright",
       "Ja Morant",
@@ -134391,7 +134416,6 @@
     ],
     "teammates": [
       "Aaron Holiday",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amen Thompson",
       "Cam Whitmore",
@@ -136065,6 +136089,10 @@
       {
         "team": "BOS",
         "season": 2019
+      },
+      {
+        "team": "POR",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -136146,7 +136174,15 @@
       "R.J. Hunter",
       "Terry Rozier",
       "PJ Dozier",
-      "Aron Baynes"
+      "Aron Baynes",
+      "Blake Wesley",
+      "Caleb Love",
+      "Chris Youngblood",
+      "Javonte Cooke",
+      "Jayson Kent",
+      "Jrue Holiday",
+      "Vit Krejci",
+      "Yang Hansen"
     ],
     "teammate_years": {
       "Donovan Clingan": 1,
@@ -136231,7 +136267,7 @@
     },
     "position": "C",
     "start_year": 2019,
-    "career_length": 7,
+    "career_length": 8,
     "draft_year": 2019,
     "all_star_seasons": [],
     "all_team_selections": [
@@ -136415,6 +136451,10 @@
       {
         "team": "DET",
         "season": 2025
+      },
+      {
+        "team": "DET",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -136437,7 +136477,14 @@
       "Jaden Ivey",
       "Tolu Smith",
       "Ron Harper Jr.",
-      "Jalen Duren"
+      "Jalen Duren",
+      "Caris LeVert",
+      "Chaz Lanier",
+      "Colby Jones",
+      "Duncan Robinson",
+      "Isaac Jones",
+      "Javonte Green",
+      "Kevin Huerter"
     ],
     "teammate_years": {
       "Bobi Klintman": 1,
@@ -136463,7 +136510,7 @@
     },
     "position": "SF",
     "start_year": 2025,
-    "career_length": 1,
+    "career_length": 2,
     "draft_year": 2025,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -136474,8 +136521,7 @@
       "UTA",
       "TOT",
       "BRK",
-      "PHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -136515,7 +136561,7 @@
         "season": 2018
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -137070,7 +137116,6 @@
       "Steve Novak",
       "T.J. Warren",
       "Taurean Prince",
-      "Terrence Shannon Jr",
       "Terrence Shannon Jr.",
       "Thabo Sefolosha",
       "Tibor Pleiß",
@@ -137806,7 +137851,6 @@
       "Daniel Theis",
       "Danny Green",
       "Danuel House Jr.",
-      "Dario Saric",
       "Dario Šarić",
       "Darius Bazley",
       "Darren Collison",
@@ -138346,8 +138390,7 @@
   },
   "Ryan Dunn": {
     "teams": [
-      "PHO",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -138355,7 +138398,7 @@
         "season": 2025
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -138453,7 +138496,6 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "AJ Johnson",
       "Alec Burks",
       "Aleksej Pokusevski",
@@ -138467,7 +138509,6 @@
       "Bilal Coulibaly",
       "Bismack Biyombo",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Bojan Bogdanović",
       "Brook Lopez",
       "Bruce Brown",
@@ -139454,7 +139495,6 @@
       "Derrick Rose",
       "Desmond Bane",
       "Dillon Brooks",
-      "GG Jackson",
       "GG Jackson II",
       "Ja Morant",
       "Jack White",
@@ -139625,13 +139665,12 @@
       "Moses Brown",
       "Rayan Rupert",
       "Robert Williams",
-      "Robert Williams III",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Skylar Mays",
       "Taze Moore",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "teammate_years": {
@@ -139888,7 +139927,6 @@
       "Dennis Schröder",
       "Derrick Rose",
       "Desmond Bane",
-      "GG Jackson",
       "GG Jackson II",
       "Ja Morant",
       "Jack White",
@@ -140295,7 +140333,7 @@
       "Jerryd Bayless",
       "Jevon Carter",
       "Jimmer Fredette",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Joe Harris",
       "Joel Anthony",
       "Joel Embiid",
@@ -140978,7 +141016,6 @@
       "Nassir Little",
       "Rayan Rupert",
       "Robert Williams",
-      "Robert Williams III",
       "Ryan Arcidiacono",
       "Scoot Henderson",
       "Shaquille Harrison",
@@ -140987,7 +141024,7 @@
       "Taze Moore",
       "Toumani Camara",
       "Trendon Watford",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "teammate_years": {
@@ -142051,7 +142088,6 @@
       "Reece Beekman",
       "Riley Minix",
       "Robert Williams",
-      "Robert Williams III",
       "Sandro Mamukelashvili",
       "Scoot Henderson",
       "Shaedon Sharpe",
@@ -142067,7 +142103,7 @@
       "Tristen Newton",
       "Vasilije Micić",
       "Victor Wembanyama",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Wendell Moore Jr.",
       "Yang Hansen",
       "Zach Collins",
@@ -142525,7 +142561,8 @@
     "teams": [
       "POR",
       "SAC",
-      "TOT"
+      "TOT",
+      "WAS"
     ],
     "seasons": [
       {
@@ -142551,6 +142588,10 @@
       {
         "team": "SAC",
         "season": 2017
+      },
+      {
+        "team": "WAS",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -142712,7 +142753,28 @@
       "Langston Galloway",
       "Jordan Farmar",
       "Darren Collison",
-      "Tyreke Evans"
+      "Tyreke Evans",
+      "Alex Sarr",
+      "Alondes Williams",
+      "Anthony Davis",
+      "Anthony Gill",
+      "Bilal Coulibaly",
+      "Bub Carrington",
+      "Cam Whitmore",
+      "D'Angelo Russell",
+      "Jaden Hardy",
+      "Jamir Watkins",
+      "Julian Reese",
+      "Justin Champagnie",
+      "Kadary Richmond",
+      "Kyshawn George",
+      "Leaky Black",
+      "Malaki Branham",
+      "Sharife Cooper",
+      "Trae Young",
+      "Tre Johnson",
+      "Tristan Vukcevic",
+      "Will Riley"
     ],
     "teammate_years": {
       "Zach LaVine": 1,
@@ -143731,7 +143793,7 @@
       "Hunter Tyson",
       "Jalen Pickett",
       "Jamal Murray",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "KJ Simpson",
       "Michael Porter Jr.",
@@ -144101,7 +144163,6 @@
       "Jermaine O'Neal",
       "Jerome Robinson",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "Jonas Jerebko",
       "Jonathan Kuminga",
       "Jordan Bell",
@@ -144555,7 +144616,6 @@
     "teammates": [
       "Aaron Holiday",
       "Abdel Nader",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amen Thompson",
       "Andre Roberson",
@@ -146114,7 +146174,7 @@
       "Feron Hunt",
       "Filip Petrušev",
       "Frank Ntilikina",
-      "GG Jackson",
+      "GG Jackson II",
       "Gordon Hayward",
       "Gorgui Dieng",
       "Grant Williams",
@@ -146917,7 +146977,6 @@
     ],
     "teammates": [
       "Aaron Holiday",
-      "Alperen Sengun",
       "Alperen Şengün",
       "Amen Thompson",
       "Boban Marjanović",
@@ -147066,7 +147125,6 @@
     "teammates": [
       "A.J. Green",
       "A.J. Lawson",
-      "AJ Green",
       "AJ Johnson",
       "Aaron Gordon",
       "Al-Farouq Aminu",
@@ -147090,7 +147148,6 @@
       "Ben McLemore",
       "Blake Griffin",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Brad Wanamaker",
       "Brodric Thomas",
       "Brook Lopez",
@@ -147579,7 +147636,7 @@
       "DeJon Jarreau",
       "Drew Eubanks",
       "Elijah Harkless",
-      "GG Jackson",
+      "GG Jackson II",
       "Isaiah Collier",
       "Ja Morant",
       "Jaden Springer",
@@ -147743,7 +147800,7 @@
       "ATL",
       "LAC",
       "TOT",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -147775,7 +147832,7 @@
         "season": 2020
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -148472,6 +148529,10 @@
       {
         "team": "MIN",
         "season": 2025
+      },
+      {
+        "team": "MIN",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -148493,7 +148554,15 @@
       "Joe Ingles",
       "PJ Dozier",
       "Josh Minott",
-      "Tristen Newton"
+      "Tristen Newton",
+      "Ayo Dosunmu",
+      "Enrique Freeman",
+      "Joan Beringer",
+      "Johnny Juzang",
+      "Julian Phillips",
+      "Kyle Anderson",
+      "Rocco Zikarsky",
+      "Zyon Pullin"
     ],
     "teammate_years": {
       "Rob Dillingham": 1,
@@ -148518,7 +148587,7 @@
     },
     "position": "SG",
     "start_year": 2025,
-    "career_length": 1,
+    "career_length": 2,
     "draft_year": 2025,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -149894,8 +149963,7 @@
   },
   "Tidjane Salaün": {
     "teams": [
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -149903,7 +149971,7 @@
         "season": 2025
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -149944,7 +150012,7 @@
       "Tre Mann",
       "Vasilije Micić",
       "Wendell Moore Jr.",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "teammate_years": {
       "Josh Green": 1,
@@ -150166,7 +150234,6 @@
       "Jimmy Butler",
       "Joakim Noah",
       "John Jenkins",
-      "Jonas Valanciunas",
       "Jonas Valančiūnas",
       "Jonathon Simmons",
       "Josh Green",
@@ -150937,7 +151004,6 @@
       "Ron Baker",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Ronnie Brewer",
       "Ronnie Price",
       "Rudy Gay",
@@ -151422,7 +151488,6 @@
       "Paul Reed",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Simone Fontecchio",
       "Tim Hardaway Jr.",
       "Tobias Harris",
@@ -152665,7 +152730,7 @@
       "MEM",
       "BRK",
       "TOT",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -152681,7 +152746,7 @@
         "season": 2024
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -152830,7 +152895,6 @@
       "Vasilije Micić",
       "Vince Williams Jr.",
       "Wenyen Gabriel",
-      "Xavier Tillman",
       "Xavier Tillman Sr.",
       "Yuta Watanabe",
       "Zavier Simpson",
@@ -153024,13 +153088,12 @@
       "Moses Brown",
       "Rayan Rupert",
       "Robert Williams",
-      "Robert Williams III",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Skylar Mays",
       "Taze Moore",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "teammate_years": {
@@ -153200,7 +153263,7 @@
       "Saddiq Bey",
       "Seth Lundy",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Skylar Mays",
       "Solomon Hill",
       "Taurean Prince",
@@ -153806,8 +153869,7 @@
     "teams": [
       "TOT",
       "OKC",
-      "CHO",
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
@@ -153831,7 +153893,7 @@
         "season": 2022
       },
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -153979,7 +154041,6 @@
       "Vasilije Micić",
       "Vit Krejci",
       "Wendell Moore Jr.",
-      "Xavier Tillman",
       "Xavier Tillman Sr.",
       "Yuta Watanabe",
       "Zavier Simpson"
@@ -154645,7 +154706,8 @@
       "WAS",
       "LAL",
       "MEM",
-      "TOT"
+      "TOT",
+      "NYK"
     ],
     "seasons": [
       {
@@ -154663,6 +154725,10 @@
       {
         "team": "MEM",
         "season": 2024
+      },
+      {
+        "team": "NYK",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -154870,7 +154936,21 @@
       "Jack White",
       "Timmy Allen",
       "Brandon Clarke",
-      "GG Jackson II"
+      "GG Jackson II",
+      "Ariel Hukporti",
+      "Dillon Jones",
+      "Jalen Brunson",
+      "Jeremy Sochan",
+      "Jordan Clarkson",
+      "Josh Hart",
+      "Karl-Anthony Towns",
+      "Kevin McCullar Jr.",
+      "Mikal Bridges",
+      "Miles McBride",
+      "Mitchell Robinson",
+      "Mohamed Diawara",
+      "Pacome Dadiet",
+      "Tyler Kolek"
     ],
     "teammate_years": {
       "Javonte Green": 2,
@@ -155081,7 +155161,7 @@
     },
     "position": "C",
     "start_year": 2024,
-    "career_length": 2,
+    "career_length": 3,
     "draft_year": 2024,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -155753,6 +155833,10 @@
       {
         "team": "ORL",
         "season": 2025
+      },
+      {
+        "team": "ORL",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -155771,7 +155855,15 @@
       "Jonathan Isaac",
       "Jett Howard",
       "Trevelin Queen",
-      "Jalen Suggs"
+      "Jalen Suggs",
+      "Alex Morales",
+      "Colin Castleton",
+      "Desmond Bane",
+      "Jamal Cain",
+      "Jase Richardson",
+      "Jevon Carter",
+      "Noah Penda",
+      "Orlando Robinson"
     ],
     "teammate_years": {
       "Wendell Carter Jr.": 1,
@@ -155793,7 +155885,7 @@
     },
     "position": "SF",
     "start_year": 2025,
-    "career_length": 1,
+    "career_length": 2,
     "draft_year": 2025,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -156519,7 +156611,7 @@
       "Richaun Holmes",
       "Ryan Rollins",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Trey Jemison",
@@ -156598,7 +156690,7 @@
       "Aaron Nesmith",
       "Alex Len",
       "Alex Reese",
-      "Alperen Sengun",
+      "Alperen Şengün",
       "Amen Thompson",
       "Andrew Nembhard",
       "Andrew Wiggins",
@@ -156927,7 +157019,7 @@
       "Emoni Bates",
       "Evan Mobley",
       "Frank Kaminsky",
-      "GG Jackson",
+      "GG Jackson II",
       "Gabriel Deck",
       "Gary Payton II",
       "George Hill",
@@ -157511,9 +157603,8 @@
       "OG Anunoby",
       "P.J. Tucker",
       "Pacome Dadiet",
-      "Pacôme Dadiet",
       "Precious Achiuwa",
-      "Trey Jemison III"
+      "Trey Jemison"
     ],
     "teammate_years": {
       "Anton Watson": 1,
@@ -158378,8 +158469,7 @@
   },
   "Tyson Etienne": {
     "teams": [
-      "BRK",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -158387,7 +158477,7 @@
         "season": 2025
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -158588,7 +158678,6 @@
       "John Lucas III",
       "Johnny Davis",
       "Jon Teske",
-      "Jonas Valanciunas",
       "Jonas Valančiūnas",
       "Jontay Porter",
       "Jordan Bell",
@@ -159547,7 +159636,8 @@
   "Vit Krejci": {
     "teams": [
       "ATL",
-      "OKC"
+      "OKC",
+      "POR"
     ],
     "seasons": [
       {
@@ -159565,6 +159655,10 @@
       {
         "team": "OKC",
         "season": 2022
+      },
+      {
+        "team": "POR",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -159628,7 +159722,25 @@
       "Josh Giddey",
       "Kenrich Williams",
       "Paul Watson",
-      "Théo Maledon"
+      "Théo Maledon",
+      "Blake Wesley",
+      "Caleb Love",
+      "Chris Youngblood",
+      "Deni Avdija",
+      "Donovan Clingan",
+      "Duop Reath",
+      "Javonte Cooke",
+      "Jayson Kent",
+      "Jerami Grant",
+      "Jrue Holiday",
+      "Kris Murray",
+      "Matisse Thybulle",
+      "Robert Williams",
+      "Scoot Henderson",
+      "Shaedon Sharpe",
+      "Sidy Cissoko",
+      "Toumani Camara",
+      "Yang Hansen"
     ],
     "teammate_years": {
       "Terance Mann": 1,
@@ -159695,7 +159807,7 @@
     },
     "position": "PG",
     "start_year": 2022,
-    "career_length": 4,
+    "career_length": 5,
     "draft_year": 2022,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -160176,7 +160288,6 @@
       "Torrey Craig",
       "Trevelin Queen",
       "Tristan Da Silva",
-      "Tristan da Silva",
       "Troy Brown Jr.",
       "Tyler Cook",
       "Tyler Ulis",
@@ -160488,7 +160599,6 @@
       "Reece Beekman",
       "Ron Harper Jr.",
       "Ron Holland",
-      "Ronald Holland II",
       "Rudy Gobert",
       "Seth Curry",
       "Shake Milton",
@@ -160665,7 +160775,8 @@
     "teams": [
       "MEM",
       "BOS",
-      "TOT"
+      "TOT",
+      "CHO"
     ],
     "seasons": [
       {
@@ -160691,6 +160802,10 @@
       {
         "team": "MEM",
         "season": 2021
+      },
+      {
+        "team": "CHO",
+        "season": 2026
       }
     ],
     "teammates": [
@@ -160834,7 +160949,21 @@
       "Gorgui Dieng",
       "Grayson Allen",
       "Jonas Valančiūnas",
-      "Sean McDermott"
+      "Sean McDermott",
+      "Antonio Reeves",
+      "Brandon Miller",
+      "Coby White",
+      "Josh Green",
+      "Kon Knueppel",
+      "LaMelo Ball",
+      "Liam McNeeley",
+      "Miles Bridges",
+      "Moussa Diabaté",
+      "PJ Hall",
+      "Pat Connaughton",
+      "Ryan Kalkbrenner",
+      "Sion James",
+      "Tidjane Salaün"
     ],
     "teammate_years": {
       "Baylor Scheierman": 1,
@@ -160981,7 +161110,7 @@
     },
     "position": "PF",
     "start_year": 2021,
-    "career_length": 5,
+    "career_length": 6,
     "draft_year": 2021,
     "all_star_seasons": [],
     "all_team_selections": [],
@@ -161754,7 +161883,6 @@
       "Dariq Whitehead",
       "DeJon Jarreau",
       "Desmond Bane",
-      "GG Jackson",
       "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
@@ -161932,7 +162060,7 @@
       "Damjan Rudež",
       "Daniel Gafford",
       "Daniel Theis",
-      "Dario Saric",
+      "Dario Šarić",
       "David Nwaba",
       "David Roddy",
       "Davion Mitchell",
@@ -162395,7 +162523,7 @@
       "James Ennis III",
       "Jay Huff",
       "Jeff Green",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "Justin Holiday",
       "KJ Simpson",
@@ -162486,8 +162614,7 @@
   "Ziaire Williams": {
     "teams": [
       "MEM",
-      "BRK",
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
@@ -162507,7 +162634,7 @@
         "season": 2022
       },
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -162919,7 +163046,7 @@
       "Rudy Gobert",
       "Santi Aldama",
       "Scotty Pippen Jr.",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Vince Williams Jr.",
       "Yuki Kawamura",
       "Zach Edey"
@@ -171078,7 +171205,6 @@
       "Desmond Bane",
       "Domantas Sabonis",
       "Duane Washington Jr.",
-      "GG Jackson",
       "GG Jackson II",
       "Gabe York",
       "Goga Bitadze",
@@ -177323,7 +177449,7 @@
   "Isaiah Livers": {
     "teams": [
       "DET",
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
@@ -177339,7 +177465,7 @@
         "season": 2022
       },
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -187396,7 +187522,7 @@
       "P.J. Washington",
       "Seth Curry",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Terry Rozier",
       "Théo Maledon",
       "Trae Young",
@@ -191091,7 +191217,6 @@
       "Jason Preston",
       "Javonte Smart",
       "Jimmy Butler",
-      "Jimmy Butler III",
       "John Collins",
       "Johnny Juzang",
       "Jordan Clarkson",
@@ -198725,13 +198850,11 @@
     ],
     "teammates": [
       "A.J. Green",
-      "AJ Green",
       "Alex Antetokounmpo",
       "Andre Jackson Jr.",
       "Arron Afflalo",
       "Axel Toupane",
       "Bobby Portis",
-      "Bobby Portis Jr.",
       "Brook Lopez",
       "Bryn Forbes",
       "Cam Thomas",
@@ -266192,7 +266315,7 @@
       "Malaki Branham",
       "Malcolm Hill",
       "Onyeka Okongwu",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Skylar Mays",
       "Solomon Hill",
       "Timothé Luwawu-Cabarrot",
@@ -948950,7 +949073,7 @@
       "Jim McElroy",
       "Jim Price",
       "Jim Washington",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Jimmy Walker",
       "Jo Jo White",
       "Joe Meriweather",
@@ -1147117,44 +1147240,6 @@
     "all_team_selections": [],
     "awards_won": []
   },
-  "AJ Green": {
-    "teams": [
-      "MIL"
-    ],
-    "seasons": [
-      {
-        "team": "MIL",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Alex Antetokounmpo",
-      "Andre Jackson Jr.",
-      "Bobby Portis Jr.",
-      "Cam Thomas",
-      "Cole Anthony",
-      "Cormac Ryan",
-      "Gary Harris",
-      "Gary Trent Jr.",
-      "Giannis Antetokounmpo",
-      "Jericho Sims",
-      "Kevin Porter Jr.",
-      "Kyle Kuzma",
-      "Mark Sears",
-      "Myles Turner",
-      "Ousmane Dieng",
-      "Pete Nance",
-      "Ryan Rollins",
-      "Taurean Prince",
-      "Thanasis Antetokounmpo"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
   "Alex Antetokounmpo": {
     "teams": [
       "MIL"
@@ -1147166,47 +1147251,9 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Andre Jackson Jr.",
-      "Bobby Portis Jr.",
-      "Cam Thomas",
-      "Cole Anthony",
-      "Cormac Ryan",
-      "Gary Harris",
-      "Gary Trent Jr.",
-      "Giannis Antetokounmpo",
-      "Jericho Sims",
-      "Kevin Porter Jr.",
-      "Kyle Kuzma",
-      "Mark Sears",
-      "Myles Turner",
-      "Ousmane Dieng",
-      "Pete Nance",
-      "Ryan Rollins",
-      "Taurean Prince",
-      "Thanasis Antetokounmpo"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Bobby Portis Jr.": {
-    "teams": [
-      "MIL"
-    ],
-    "seasons": [
-      {
-        "team": "MIL",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "AJ Green",
-      "Alex Antetokounmpo",
-      "Andre Jackson Jr.",
+      "Bobby Portis",
       "Cam Thomas",
       "Cole Anthony",
       "Cormac Ryan",
@@ -1147242,10 +1147289,10 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Alex Antetokounmpo",
       "Andre Jackson Jr.",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Cam Thomas",
       "Cole Anthony",
       "Gary Harris",
@@ -1147280,10 +1147327,10 @@
       }
     ],
     "teammates": [
-      "AJ Green",
+      "A.J. Green",
       "Alex Antetokounmpo",
       "Andre Jackson Jr.",
-      "Bobby Portis Jr.",
+      "Bobby Portis",
       "Cam Thomas",
       "Cole Anthony",
       "Cormac Ryan",
@@ -1147512,7 +1147559,7 @@
       "Hunter Tyson",
       "Jalen Pickett",
       "Jamal Murray",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "KJ Simpson",
       "Nikola Jokić",
@@ -1147549,7 +1147596,7 @@
       "Hunter Tyson",
       "Jalen Pickett",
       "Jamal Murray",
-      "Jonas Valanciunas",
+      "Jonas Valančiūnas",
       "Julian Strawther",
       "KJ Simpson",
       "Nikola Jokić",
@@ -1147558,77 +1147605,6 @@
       "Tim Hardaway Jr.",
       "Tyus Jones",
       "Zeke Nnaji"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Jonas Valanciunas": {
-    "teams": [
-      "DEN"
-    ],
-    "seasons": [
-      {
-        "team": "DEN",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Aaron Gordon",
-      "Bruce Brown",
-      "Cameron Johnson",
-      "Christian Braun",
-      "Curtis Jones",
-      "DaRon Holmes II",
-      "David Roddy",
-      "Hunter Tyson",
-      "Jalen Pickett",
-      "Jamal Murray",
-      "Julian Strawther",
-      "KJ Simpson",
-      "Nikola Jokić",
-      "Peyton Watson",
-      "Spencer Jones",
-      "Tim Hardaway Jr.",
-      "Tyus Jones",
-      "Zeke Nnaji"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Alperen Sengun": {
-    "teams": [
-      "HOU"
-    ],
-    "seasons": [
-      {
-        "team": "HOU",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Aaron Holiday",
-      "Amen Thompson",
-      "Clint Capela",
-      "Dorian Finney-Smith",
-      "Isaiah Crawford",
-      "JD Davison",
-      "Jabari Smith Jr.",
-      "Jae'Sean Tate",
-      "Jeff Green",
-      "Josh Okogie",
-      "Kevin Durant",
-      "Reed Sheppard",
-      "Steven Adams",
-      "Tari Eason",
-      "Tristen Newton"
     ],
     "position": "",
     "start_year": 2026,
@@ -1148078,7 +1148054,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148121,50 +1148097,7 @@
       "Cam Spencer",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
-      "Ja Morant",
-      "Jahmai Mashack",
-      "Javon Small",
-      "Jaylen Wells",
-      "Kentavious Caldwell-Pope",
-      "Lawson Lovering",
-      "Lucas Williamson",
-      "Olivier-Maxence Prosper",
-      "Rayan Rupert",
-      "Santi Aldama",
-      "Scotty Pippen Jr.",
-      "Taj Gibson",
-      "Taylor Hendricks",
-      "Toby Okani",
-      "Ty Jerome",
-      "Tyler Burton",
-      "Walter Clayton Jr.",
-      "Zach Edey"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "GG Jackson": {
-    "teams": [
-      "MEM"
-    ],
-    "seasons": [
-      {
-        "team": "MEM",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Adama Bal",
-      "Brandon Clarke",
-      "Cam Spencer",
-      "Cedric Coward",
-      "Dariq Whitehead",
-      "DeJon Jarreau",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148208,7 +1148141,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Javon Small",
       "Jaylen Wells",
@@ -1148251,7 +1148184,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Jaylen Wells",
@@ -1148294,7 +1148227,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148337,7 +1148270,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148380,7 +1148313,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148423,7 +1148356,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148466,7 +1148399,7 @@
       "Cedric Coward",
       "Dariq Whitehead",
       "DeJon Jarreau",
-      "GG Jackson",
+      "GG Jackson II",
       "Ja Morant",
       "Jahmai Mashack",
       "Javon Small",
@@ -1148678,43 +1148611,6 @@
     "all_team_selections": [],
     "awards_won": []
   },
-  "Jimmy Butler III": {
-    "teams": [
-      "GSW"
-    ],
-    "seasons": [
-      {
-        "team": "GSW",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Al Horford",
-      "Brandin Podziemski",
-      "Charles Bassey",
-      "De'Anthony Melton",
-      "Draymond Green",
-      "Gary Payton II",
-      "Gui Santos",
-      "Kristaps Porziņģis",
-      "LJ Cryer",
-      "Malevy Leons",
-      "Moses Moody",
-      "Nate Williams",
-      "Omer Yurtseven",
-      "Pat Spencer",
-      "Quinten Post",
-      "Seth Curry",
-      "Stephen Curry",
-      "Will Richard"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
   "LJ Cryer": {
     "teams": [
       "GSW"
@@ -1148733,7 +1148629,7 @@
       "Draymond Green",
       "Gary Payton II",
       "Gui Santos",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Kristaps Porziņģis",
       "Malevy Leons",
       "Moses Moody",
@@ -1148770,7 +1148666,7 @@
       "Draymond Green",
       "Gary Payton II",
       "Gui Santos",
-      "Jimmy Butler III",
+      "Jimmy Butler",
       "Kristaps Porziņģis",
       "LJ Cryer",
       "Malevy Leons",
@@ -1148815,7 +1148711,7 @@
       "Noah Penda",
       "Orlando Robinson",
       "Paolo Banchero",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Wendell Carter Jr."
     ],
     "position": "",
@@ -1148851,7 +1148747,7 @@
       "Noah Penda",
       "Orlando Robinson",
       "Paolo Banchero",
-      "Tristan da Silva",
+      "Tristan Da Silva",
       "Wendell Carter Jr."
     ],
     "position": "",
@@ -1148887,43 +1148783,7 @@
       "Moritz Wagner",
       "Orlando Robinson",
       "Paolo Banchero",
-      "Tristan da Silva",
-      "Wendell Carter Jr."
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Tristan da Silva": {
-    "teams": [
-      "ORL"
-    ],
-    "seasons": [
-      {
-        "team": "ORL",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Alex Morales",
-      "Anthony Black",
-      "Colin Castleton",
-      "Desmond Bane",
-      "Franz Wagner",
-      "Goga Bitadze",
-      "Jalen Suggs",
-      "Jamal Cain",
-      "Jase Richardson",
-      "Jett Howard",
-      "Jevon Carter",
-      "Jonathan Isaac",
-      "Moritz Wagner",
-      "Noah Penda",
-      "Orlando Robinson",
-      "Paolo Banchero",
+      "Tristan Da Silva",
       "Wendell Carter Jr."
     ],
     "position": "",
@@ -1148960,7 +1148820,7 @@
       "Leaky Black",
       "Malaki Branham",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic",
@@ -1149000,7 +1148860,7 @@
       "Leaky Black",
       "Malaki Branham",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic",
@@ -1149040,47 +1148900,7 @@
       "Leaky Black",
       "Malaki Branham",
       "Sharife Cooper",
-      "Skal Labissiere",
-      "Trae Young",
-      "Tre Johnson",
-      "Tristan Vukcevic",
-      "Will Riley"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Skal Labissiere": {
-    "teams": [
-      "WAS"
-    ],
-    "seasons": [
-      {
-        "team": "WAS",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Alex Sarr",
-      "Alondes Williams",
-      "Anthony Davis",
-      "Anthony Gill",
-      "Bilal Coulibaly",
-      "Bub Carrington",
-      "Cam Whitmore",
-      "D'Angelo Russell",
-      "Jaden Hardy",
-      "Jamir Watkins",
-      "Julian Reese",
-      "Justin Champagnie",
-      "Kadary Richmond",
-      "Kyshawn George",
-      "Leaky Black",
-      "Malaki Branham",
-      "Sharife Cooper",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic",
@@ -1149121,7 +1148941,7 @@
       "Leaky Black",
       "Malaki Branham",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tristan Vukcevic",
       "Will Riley"
@@ -1149161,7 +1148981,7 @@
       "Leaky Black",
       "Malaki Branham",
       "Sharife Cooper",
-      "Skal Labissiere",
+      "Skal Labissière",
       "Trae Young",
       "Tre Johnson",
       "Tristan Vukcevic"
@@ -1149315,11 +1149135,11 @@
   },
   "CJ Huntley": {
     "teams": [
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -1149352,11 +1149172,11 @@
   },
   "Khaman Maluach": {
     "teams": [
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -1149389,11 +1149209,11 @@
   },
   "Koby Brea": {
     "teams": [
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -1149426,11 +1149246,11 @@
   },
   "Nigel Hayes-Davis": {
     "teams": [
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -1149463,11 +1149283,11 @@
   },
   "Rasheer Fleming": {
     "teams": [
-      "PHX"
+      "PHO"
     ],
     "seasons": [
       {
-        "team": "PHX",
+        "team": "PHO",
         "season": 2026
       }
     ],
@@ -1149706,7 +1149526,7 @@
       "Naz Reid",
       "Rocco Zikarsky",
       "Rudy Gobert",
-      "Terrence Shannon Jr",
+      "Terrence Shannon Jr.",
       "Zyon Pullin"
     ],
     "position": "",
@@ -1149743,44 +1149563,7 @@
       "Mike Conley",
       "Naz Reid",
       "Rudy Gobert",
-      "Terrence Shannon Jr",
-      "Zyon Pullin"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Terrence Shannon Jr": {
-    "teams": [
-      "MIN"
-    ],
-    "seasons": [
-      {
-        "team": "MIN",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Anthony Edwards",
-      "Ayo Dosunmu",
-      "Bones Hyland",
-      "Donte DiVincenzo",
-      "Enrique Freeman",
-      "Jaden McDaniels",
-      "Jaylen Clark",
-      "Joan Beringer",
-      "Joe Ingles",
-      "Johnny Juzang",
-      "Julian Phillips",
-      "Julius Randle",
-      "Kyle Anderson",
-      "Mike Conley",
-      "Naz Reid",
-      "Rocco Zikarsky",
-      "Rudy Gobert",
+      "Terrence Shannon Jr.",
       "Zyon Pullin"
     ],
     "position": "",
@@ -1149792,11 +1149575,11 @@
   },
   "Kon Knueppel": {
     "teams": [
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -1149818,7 +1149601,7 @@
       "Tidjane Salaün",
       "Tosan Evbuomwan",
       "Tre Mann",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "position": "",
     "start_year": 2026,
@@ -1149829,11 +1149612,11 @@
   },
   "Liam McNeeley": {
     "teams": [
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -1149855,7 +1149638,7 @@
       "Tidjane Salaün",
       "Tosan Evbuomwan",
       "Tre Mann",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "position": "",
     "start_year": 2026,
@@ -1149866,11 +1149649,11 @@
   },
   "Ryan Kalkbrenner": {
     "teams": [
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -1149892,7 +1149675,7 @@
       "Tidjane Salaün",
       "Tosan Evbuomwan",
       "Tre Mann",
-      "Xavier Tillman"
+      "Xavier Tillman Sr."
     ],
     "position": "",
     "start_year": 2026,
@@ -1149903,11 +1149686,11 @@
   },
   "Sion James": {
     "teams": [
-      "CHA"
+      "CHO"
     ],
     "seasons": [
       {
-        "team": "CHA",
+        "team": "CHO",
         "season": 2026
       }
     ],
@@ -1149929,44 +1149712,7 @@
       "Tidjane Salaün",
       "Tosan Evbuomwan",
       "Tre Mann",
-      "Xavier Tillman"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Xavier Tillman": {
-    "teams": [
-      "CHA"
-    ],
-    "seasons": [
-      {
-        "team": "CHA",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Antonio Reeves",
-      "Brandon Miller",
-      "Coby White",
-      "Drew Peterson",
-      "Grant Williams",
-      "Josh Green",
-      "Kon Knueppel",
-      "LaMelo Ball",
-      "Liam McNeeley",
-      "Miles Bridges",
-      "Moussa Diabaté",
-      "PJ Hall",
-      "Pat Connaughton",
-      "Ryan Kalkbrenner",
-      "Sion James",
-      "Tidjane Salaün",
-      "Tosan Evbuomwan",
-      "Tre Mann"
+      "Xavier Tillman Sr."
     ],
     "position": "",
     "start_year": 2026,
@@ -1150000,80 +1149746,8 @@
       "Miles McBride",
       "Mitchell Robinson",
       "OG Anunoby",
-      "Pacôme Dadiet",
-      "Trey Jemison III",
-      "Tyler Kolek"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Pacôme Dadiet": {
-    "teams": [
-      "NYK"
-    ],
-    "seasons": [
-      {
-        "team": "NYK",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Ariel Hukporti",
-      "Dillon Jones",
-      "Jalen Brunson",
-      "Jeremy Sochan",
-      "Jordan Clarkson",
-      "Jose Alvarado",
-      "Josh Hart",
-      "Karl-Anthony Towns",
-      "Kevin McCullar Jr.",
-      "Landry Shamet",
-      "Mikal Bridges",
-      "Miles McBride",
-      "Mitchell Robinson",
-      "Mohamed Diawara",
-      "OG Anunoby",
-      "Trey Jemison III",
-      "Tyler Kolek"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Trey Jemison III": {
-    "teams": [
-      "NYK"
-    ],
-    "seasons": [
-      {
-        "team": "NYK",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Ariel Hukporti",
-      "Dillon Jones",
-      "Jalen Brunson",
-      "Jeremy Sochan",
-      "Jordan Clarkson",
-      "Jose Alvarado",
-      "Josh Hart",
-      "Karl-Anthony Towns",
-      "Kevin McCullar Jr.",
-      "Landry Shamet",
-      "Mikal Bridges",
-      "Miles McBride",
-      "Mitchell Robinson",
-      "Mohamed Diawara",
-      "OG Anunoby",
-      "Pacôme Dadiet",
+      "Pacome Dadiet",
+      "Trey Jemison",
       "Tyler Kolek"
     ],
     "position": "",
@@ -1150186,44 +1149860,7 @@
       "Kevin Huerter",
       "Marcus Sasser",
       "Paul Reed",
-      "Ronald Holland II",
-      "Tobias Harris",
-      "Tolu Smith",
-      "Wendell Moore Jr."
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Ronald Holland II": {
-    "teams": [
-      "DET"
-    ],
-    "seasons": [
-      {
-        "team": "DET",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Ausar Thompson",
-      "Bobi Klintman",
-      "Cade Cunningham",
-      "Caris LeVert",
-      "Chaz Lanier",
-      "Colby Jones",
-      "Daniss Jenkins",
-      "Duncan Robinson",
-      "Isaac Jones",
-      "Isaiah Stewart",
-      "Jalen Duren",
-      "Javonte Green",
-      "Kevin Huerter",
-      "Marcus Sasser",
-      "Paul Reed",
+      "Ron Holland",
       "Tobias Harris",
       "Tolu Smith",
       "Wendell Moore Jr."
@@ -1150237,11 +1149874,11 @@
   },
   "Ben Saraf": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150275,11 +1149912,11 @@
   },
   "Chaney Johnson": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150313,11 +1149950,11 @@
   },
   "Danny Wolf": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150351,11 +1149988,11 @@
   },
   "Drake Powell": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150389,11 +1150026,11 @@
   },
   "Egor Dëmin": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150427,11 +1150064,11 @@
   },
   "Grant Nelson": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150465,11 +1150102,11 @@
   },
   "Malachi Smith": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150503,11 +1150140,11 @@
   },
   "Nolan Traore": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150541,11 +1150178,11 @@
   },
   "Trevon Scott": {
     "teams": [
-      "BKN"
+      "BRK"
     ],
     "seasons": [
       {
-        "team": "BKN",
+        "team": "BRK",
         "season": 2026
       }
     ],
@@ -1150900,12 +1150537,12 @@
       "Jrue Holiday",
       "Kris Murray",
       "Matisse Thybulle",
-      "Robert Williams III",
+      "Robert Williams",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "position": "",
@@ -1150937,12 +1150574,12 @@
       "Jrue Holiday",
       "Kris Murray",
       "Matisse Thybulle",
-      "Robert Williams III",
+      "Robert Williams",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "position": "",
@@ -1150974,12 +1150611,12 @@
       "Jrue Holiday",
       "Kris Murray",
       "Matisse Thybulle",
-      "Robert Williams III",
+      "Robert Williams",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Toumani Camara",
-      "Vít Krejčí",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "position": "",
@@ -1151011,86 +1150648,12 @@
       "Jrue Holiday",
       "Kris Murray",
       "Matisse Thybulle",
-      "Robert Williams III",
+      "Robert Williams",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Toumani Camara",
-      "Vít Krejčí",
-      "Yang Hansen"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Robert Williams III": {
-    "teams": [
-      "POR"
-    ],
-    "seasons": [
-      {
-        "team": "POR",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Blake Wesley",
-      "Caleb Love",
-      "Chris Youngblood",
-      "Deni Avdija",
-      "Donovan Clingan",
-      "Duop Reath",
-      "Javonte Cooke",
-      "Jayson Kent",
-      "Jerami Grant",
-      "Jrue Holiday",
-      "Kris Murray",
-      "Matisse Thybulle",
-      "Scoot Henderson",
-      "Shaedon Sharpe",
-      "Sidy Cissoko",
-      "Toumani Camara",
-      "Vít Krejčí",
-      "Yang Hansen"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
-  "Vít Krejčí": {
-    "teams": [
-      "POR"
-    ],
-    "seasons": [
-      {
-        "team": "POR",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "Blake Wesley",
-      "Caleb Love",
-      "Chris Youngblood",
-      "Deni Avdija",
-      "Donovan Clingan",
-      "Duop Reath",
-      "Javonte Cooke",
-      "Jayson Kent",
-      "Jerami Grant",
-      "Jrue Holiday",
-      "Kris Murray",
-      "Matisse Thybulle",
-      "Robert Williams III",
-      "Scoot Henderson",
-      "Shaedon Sharpe",
-      "Sidy Cissoko",
-      "Toumani Camara",
+      "Vit Krejci",
       "Yang Hansen"
     ],
     "position": "",
@@ -1151123,12 +1150686,12 @@
       "Jrue Holiday",
       "Kris Murray",
       "Matisse Thybulle",
-      "Robert Williams III",
+      "Robert Williams",
       "Scoot Henderson",
       "Shaedon Sharpe",
       "Sidy Cissoko",
       "Toumani Camara",
-      "Vít Krejčí"
+      "Vit Krejci"
     ],
     "position": "",
     "start_year": 2026,
@@ -1151437,44 +1151000,6 @@
     "all_team_selections": [],
     "awards_won": []
   },
-  "Dario Saric": {
-    "teams": [
-      "SAC"
-    ],
-    "seasons": [
-      {
-        "team": "SAC",
-        "season": 2026
-      }
-    ],
-    "teammates": [
-      "DaQuan Jeffries",
-      "Daeqwon Plowden",
-      "De'Andre Hunter",
-      "DeMar DeRozan",
-      "Devin Carter",
-      "Domantas Sabonis",
-      "Doug McDermott",
-      "Drew Eubanks",
-      "Dylan Cardwell",
-      "Isaiah Stevens",
-      "Keegan Murray",
-      "Killian Hayes",
-      "Malik Monk",
-      "Maxime Raynaud",
-      "Nique Clifford",
-      "Patrick Baldwin Jr.",
-      "Precious Achiuwa",
-      "Russell Westbrook",
-      "Zach LaVine"
-    ],
-    "position": "",
-    "start_year": 2026,
-    "career_length": 1,
-    "all_star_seasons": [],
-    "all_team_selections": [],
-    "awards_won": []
-  },
   "Dylan Cardwell": {
     "teams": [
       "SAC"
@@ -1151488,7 +1151013,7 @@
     "teammates": [
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "De'Andre Hunter",
       "DeMar DeRozan",
       "Devin Carter",
@@ -1151526,7 +1151051,7 @@
     "teammates": [
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "De'Andre Hunter",
       "DeMar DeRozan",
       "Devin Carter",
@@ -1151564,7 +1151089,7 @@
     "teammates": [
       "DaQuan Jeffries",
       "Daeqwon Plowden",
-      "Dario Saric",
+      "Dario Šarić",
       "De'Andre Hunter",
       "DeMar DeRozan",
       "Devin Carter",
